@@ -1,0 +1,21 @@
+name: Paquete de Android
+on: {push: {branches: [android]}}
+permissions: {contents: read}
+jobs:
+  paquete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: '17'}
+      - run: npm install --no-save --ignore-scripts @bubblewrap/core@1.28.1
+      - run: mkdir proyecto && node generar.js
+      - run: cd proyecto && chmod +x gradlew && ./gradlew --no-daemon bundleRelease assembleRelease
+      - run: |
+          mkdir salida
+          cp $(find proyecto/app/build/outputs -name '*.aab') salida/biologyto-sin-firmar.aab
+          A=$(find proyecto/app/build/outputs/apk -name '*.apk' | head -1)
+          "$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)/aapt2" dump badging "$A" | tee salida/datos.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: paquete, path: salida, retention-days: 30}
