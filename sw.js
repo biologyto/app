@@ -1,6 +1,6 @@
 // Guarda la app para usarla sin conexión. La versión cambia con cada publicación.
-const V='app-0337e579',BASE=["./", "privacidad.html", "app.webmanifest", "letra/schibsted.woff2", "icono-192.png", "icono-180.png", "datos/unidades.json", "datos/preguntas-3eso.json", "datos/preguntas-4eso.json", "datos/preguntas-1bach.json", "datos/preguntas-pau.json", "datos/mundo.json", "datos/figuras.json", "datos/escritas.json", "datos/listas.json", "datos/preguntas-mundo.json", "datos/preguntas-ibo.json"];
-self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>Promise.all(BASE.map(u=>(u.startsWith('datos/')?fetch(u+'?v=9edb5e3a'):fetch(u+'?v='+V,{cache:'reload'})).then(r=>{if(!r.ok)throw Error(u);return c.put(u,r)})))).then(()=>self.skipWaiting())));
+const V='app-da13c3a0',BASE=["./", "privacidad.html", "app.webmanifest", "letra/schibsted.woff2", "icono-192.png", "icono-180.png", "datos/unidades.json", "datos/preguntas-3eso.json", "datos/preguntas-4eso.json", "datos/preguntas-1bach.json", "datos/preguntas-pau.json", "datos/mundo.json", "datos/figuras.json", "datos/escritas.json", "datos/listas.json", "datos/preguntas-mundo.json", "datos/preguntas-ibo.json"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>Promise.all(BASE.map(u=>(u.startsWith('datos/')?fetch(u+'?v=0584a846'):fetch(u+'?v='+V,{cache:'reload'})).then(r=>{if(!r.ok)throw Error(u);return c.put(u,r)})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('app-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
   const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;
