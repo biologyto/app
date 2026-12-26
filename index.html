@@ -334,6 +334,8 @@ Promise.all(['unidades','mundo','figuras','escritas','listas','preguntas-mundo',
   clearTimeout(lento);
   const g=window.claude?.hot?.data;if(g?.ids){const m=new Map(Q.map(q=>[q.id,q]));if(g.ids.every(i=>m.has(i)))ses={...g.s,qs:g.ids.map((i,n)=>({q:m.get(i),o:g.os[n]}))}}
   pinta();
+  // contador: suma una apertura con el curso elegido, sin nada que identifique a quien entra
+  if(PAGO&&location.hostname=='biologyto.github.io'&&!navigator.webdriver&&!/[?&]nc\b/.test(location.search))fetch(PAGO.srv+'?v='+encodeURIComponent(E.curso),{mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer'}).catch(()=>{});
   // la copia para usarla sin conexión se hace después, para no competir con la primera carga
   if(WEB&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}).catch(e=>{clearTimeout(lento);const v=(navigator.userAgent.match(/OS (\d+[_.]\d+)|Android (\d+)|Chrome\/(\d+)|Version\/(\d+)/)||[''])[0].replace('_','.');
   app.innerHTML=`<h1 style="padding-top:40px">${e.red?t('No se ha podido descargar el temario','The course could not be downloaded'):t('La app no se ha podido abrir','The app could not open')}</h1><p style="margin:12px 0 18px">${e.red?t('La conexión se ha cortado a medias. Tu progreso no se pierde.','The connection dropped halfway. Your progress is safe.'):t('Tu progreso no se pierde. Si vuelve a pasar, haz una captura y envíala a j6vier@gmail.com.','Your progress is safe. If it happens again, take a screenshot and send it to j6vier@gmail.com.')}</p><button class="b" data-a="reint">${t('Reintentar','Try again')}</button><p class="m" style="margin-top:18px">${esc(String(e.message||e).slice(0,140))} · ${esc(v)} · 1.2</p>`});
