@@ -248,7 +248,10 @@ const ARREGLOS={
   'n1-03-11':[['¿Qué aporta la fase luminosa al ciclo','¿Qué aporta la fase fotodependiente al ciclo']],
   b3_017:[['ocurre la fase dependiente de la luz?','ocurre la fase fotodependiente?'],['La fase dependiente de la luz (reacciones luminosas) ocurre','La fase fotodependiente ocurre']],
   b3_050:[['durante la fase oscura del ciclo de Calvin completo','durante la fase fotoindependiente, en el ciclo de Calvin'],['during the dark stage of the Calvin cycle','during the light-independent stage, in the Calvin cycle']],
-  b3_062:[['durante la fase oscura fotosintética','durante la fase fotoindependiente de la fotosíntesis'],['during the dark stage of photosynthesis','during the light-independent stage of photosynthesis']]};
+  b3_062:[['durante la fase oscura fotosintética','durante la fase fotoindependiente de la fotosíntesis'],['during the dark stage of photosynthesis','during the light-independent stage of photosynthesis']],
+  oa_073:[['se une a la B₁₂ en el íleon terminal;','se une a la B₁₂ en el duodeno, y el complejo se absorbe en el íleon terminal;'],['binds B₁₂, which is absorbed in the terminal ileum;','binds B₁₂ in the duodenum, and the complex is absorbed in the terminal ileum;']],
+  oe_017:[['pareja conspecific y','pareja conespecífica y']],
+  og_034:[['Las estructuras vestigiales evidencian:','Las estructuras vestigiales son:'],['Homólogas reducidas de ancestros.','Órganos reducidos, heredados de un ancestro.'],['Vestigial structures are evidence of:','Vestigial structures are:'],['Reduced homologous structures from ancestors.','Reduced organs inherited from an ancestor.']]};
 const arregla=q=>ARREGLOS[q.id]?JSON.parse(ARREGLOS[q.id].reduce((s,[a,b])=>s.replace(a,b),JSON.stringify(q))):q;
 const mete=async k=>{const u='datos/pago.bin?v='+PAGO.v,r=await fetch(u);if(!r.ok)throw Error(r.status);const b=new Uint8Array(await r.arrayBuffer());let d;try{d=JSON.parse(new TextDecoder().decode(await descifra(k,b)))}catch(e){throw Object.assign(Error('llave'),{mal:1})}
   const m=new Map(d.q.map(q=>[q.id,arregla(q)])),w=new Map(d.x.map(q=>[q.id,q]));Q=Q.map(q=>q.x?m.get(q.id)||q:q);X=X.map(q=>q.x?w.get(q.id)||q:q);llave=k;
