@@ -355,7 +355,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&$('#visor').innerHTML){$('#visor').innerHTML='';return}if(!ses?.qs||ses.hecho||e.ctrlKey||e.metaKey||e.altKey)return;const i='1234'.indexOf(e.key)>=0?'1234'.indexOf(e.key):'abcd'.indexOf(e.key.toLowerCase());if(e.key.length==1&&i>=0){const b=document.querySelectorAll('.o')[i];if(b&&!b.disabled)b.click()}});
 addEventListener('hashchange',()=>{if(ses&&!ses.borra)clearInterval(ses.reloj);ses=null;if(!/^(progreso|pasa=)/.test(ruta()))trae=null;$('#visor').innerHTML='';pinta();scrollTo(0,0)});
 // Carga del temario: si una descarga se corta, se reintenta sola antes de avisar
-const dir=f=>'datos/'+f+'.json?v=e25b865e';
+const dir=f=>'datos/'+f+'.json?v=d42a5f92';
 const baja=async f=>{for(let i=0;;i++){const c=window.AbortController&&new AbortController(),k=setTimeout(()=>c&&c.abort(),3e4);try{const u=dir(f),r=await fetch(i?u+(u.includes('?')?'&':'?')+'r='+i:u,{signal:c?c.signal:undefined,...(i?{cache:'reload'}:{})});if(!r.ok)throw Error(r.status);return await r.json()}catch(e){if(i>3)throw Object.assign(Error(f+': '+(e.message||e)),{red:1});await new Promise(s=>setTimeout(s,600*2**i))}finally{clearTimeout(k)}}};
 const lento=setTimeout(()=>{app.insertAdjacentHTML('beforeend',`<p class="m" style="padding-top:18px">${t('Cargando el temario…','Loading the course…')}</p>`)},2500);
 A.reint=async()=>{try{for(const k of await caches.keys())if(k.startsWith('app-'))await caches.delete(k);for(const w of await navigator.serviceWorker.getRegistrations())await w.unregister()}catch(e){}location.reload()};
