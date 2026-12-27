@@ -244,6 +244,8 @@ const motivo=e=>({otro:t('Este código ya se usa en otro dispositivo y solo vale
 const revisa=async()=>{if(!llave||Date.now()-(+lee('visto')||0)<864e5)return;try{const j=await registro('mira',lee('cod'));if(j.ok)pon('visto',Date.now());else{olvida();pon('fuera',j.e)}}catch(e){}};
 // Correcciones de texto de preguntas ya cifradas. Cuando se vuelva a generar pago.bin con ellas hechas, sobran.
 const ARREGLOS={
+  'n1-03-10':[['en la fase luminosa','en la fase fotodependiente']],
+  'n1-03-11':[['¿Qué aporta la fase luminosa al ciclo','¿Qué aporta la fase fotodependiente al ciclo']],
   b3_017:[['ocurre la fase dependiente de la luz?','ocurre la fase fotodependiente?'],['La fase dependiente de la luz (reacciones luminosas) ocurre','La fase fotodependiente ocurre']],
   b3_050:[['durante la fase oscura del ciclo de Calvin completo','durante la fase fotoindependiente, en el ciclo de Calvin'],['during the dark stage of the Calvin cycle','during the light-independent stage, in the Calvin cycle']],
   b3_062:[['durante la fase oscura fotosintética','durante la fase fotoindependiente de la fotosíntesis'],['during the dark stage of photosynthesis','during the light-independent stage of photosynthesis']]};
@@ -355,7 +357,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&$('#visor').innerHTML){$('#visor').innerHTML='';return}if(!ses?.qs||ses.hecho||e.ctrlKey||e.metaKey||e.altKey)return;const i='1234'.indexOf(e.key)>=0?'1234'.indexOf(e.key):'abcd'.indexOf(e.key.toLowerCase());if(e.key.length==1&&i>=0){const b=document.querySelectorAll('.o')[i];if(b&&!b.disabled)b.click()}});
 addEventListener('hashchange',()=>{if(ses&&!ses.borra)clearInterval(ses.reloj);ses=null;if(!/^(progreso|pasa=)/.test(ruta()))trae=null;$('#visor').innerHTML='';pinta();scrollTo(0,0)});
 // Carga del temario: si una descarga se corta, se reintenta sola antes de avisar
-const dir=f=>'datos/'+f+'.json?v=d42a5f92';
+const dir=f=>'datos/'+f+'.json?v=7e98735b';
 const baja=async f=>{for(let i=0;;i++){const c=window.AbortController&&new AbortController(),k=setTimeout(()=>c&&c.abort(),3e4);try{const u=dir(f),r=await fetch(i?u+(u.includes('?')?'&':'?')+'r='+i:u,{signal:c?c.signal:undefined,...(i?{cache:'reload'}:{})});if(!r.ok)throw Error(r.status);return await r.json()}catch(e){if(i>3)throw Object.assign(Error(f+': '+(e.message||e)),{red:1});await new Promise(s=>setTimeout(s,600*2**i))}finally{clearTimeout(k)}}};
 const lento=setTimeout(()=>{app.insertAdjacentHTML('beforeend',`<p class="m" style="padding-top:18px">${t('Cargando el temario…','Loading the course…')}</p>`)},2500);
 A.reint=async()=>{try{for(const k of await caches.keys())if(k.startsWith('app-'))await caches.delete(k);for(const w of await navigator.serviceWorker.getRegistrations())await w.unregister()}catch(e){}location.reload()};
