@@ -225,7 +225,7 @@ progreso(){const v=preg().filter(q=>E.r[q.id]).length,n=preg().length,k=racha(),
   ${trae?.m?`<p role="status"><b>${esc(trae.m)}</b></p>`:''}${trae?.c?`<label class="m" for="cop">${t('Tu enlace (selecciónalo y cópialo):','Your link (select and copy it):')}</label><textarea class="esc" id="cop" readonly style="min-height:90px;font-size:13px;word-break:break-all">${trae.c}</textarea>`:''}${trae?.p?`<label class="m" for="peg">${t('Pega aquí el enlace:','Paste the link here:')}</label><textarea class="esc" id="peg" style="min-height:90px;font-size:13px">${trae.v?esc(trae.v):''}</textarea><p><button class="b" data-a="mete">${t('Añadir a este dispositivo','Add to this device')}</button></p>`:''}
   <div class="row" style="margin-bottom:22px"><button class="b s" data-a="saca">${t('Copiar mi progreso','Copy my progress')}</button>${trae?.p?'':`<button class="b s" data-a="pega">${t('Traer progreso','Bring progress in')}</button>`}</div>
   <p><button class="b s" data-a="borra">${ses?.borra?t('Toca otra vez para borrarlo todo','Tap again to delete everything'):t('Borrar mi progreso','Delete my progress')}</button></p>
-  <p class="m">© Javier Fernández-Portal Díaz del Río. ${t('Todos los derechos reservados: puedes usarla para estudiar, pero no copiar, repartir ni publicar su contenido sin permiso del autor.','All rights reserved: you may use it to study, but not copy, share or publish its content without the author’s permission.')} ${t('¿Has visto un error? Escribe a','Found a mistake? Write to')} <a href="mailto:j6vier@gmail.com">j6vier@gmail.com</a>. ${t('Versión 1.4.8, diciembre de 2026.','Version 1.4.8, December 2026.')} <a href="privacidad.html">${t('Privacidad','Privacy')}</a></p>`}};
+  <p class="m">© Javier Fernández-Portal Díaz del Río. ${t('Todos los derechos reservados: puedes usarla para estudiar, pero no copiar, repartir ni publicar su contenido sin permiso del autor.','All rights reserved: you may use it to study, but not copy, share or publish its content without the author’s permission.')} ${t('¿Has visto un error? Escribe a','Found a mistake? Write to')} <a href="mailto:j6vier@gmail.com">j6vier@gmail.com</a>. ${t('Versión 1.4.9, diciembre de 2026.','Version 1.4.9, December 2026.')} <a href="privacidad.html">${t('Privacidad','Privacy')}</a></p>`}};
 
 // Contenido de pago: AES-GCM. El código abre la llave y la llave, los archivos. 
 const de64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),SU=()=>crypto.subtle;
@@ -244,17 +244,67 @@ const motivo=e=>({otro:t('Este código ya se usa en otro dispositivo y solo vale
 const revisa=async()=>{if(!llave||Date.now()-(+lee('visto')||0)<864e5)return;try{const j=await registro('mira',lee('cod'));if(j.ok)pon('visto',Date.now());else{olvida();pon('fuera',j.e)}}catch(e){}};
 // Correcciones de texto de preguntas ya cifradas. Cuando se vuelva a generar pago.bin con ellas hechas, sobran.
 const ARREGLOS={
-  'n1-03-10':[['en la fase luminosa','en la fase fotodependiente']],
-  'n1-03-11':[['¿Qué aporta la fase luminosa al ciclo','¿Qué aporta la fase fotodependiente al ciclo']],
-  b3_017:[['ocurre la fase dependiente de la luz?','ocurre la fase fotodependiente?'],['La fase dependiente de la luz (reacciones luminosas) ocurre','La fase fotodependiente ocurre']],
-  b3_050:[['durante la fase oscura del ciclo de Calvin completo','durante la fase fotoindependiente, en el ciclo de Calvin'],['during the dark stage of the Calvin cycle','during the light-independent stage, in the Calvin cycle']],
-  b3_062:[['durante la fase oscura fotosintética','durante la fase fotoindependiente de la fotosíntesis'],['during the dark stage of photosynthesis','during the light-independent stage of photosynthesis']],
-  oa_073:[['se une a la B₁₂ en el íleon terminal;','se une a la B₁₂ en el duodeno, y el complejo se absorbe en el íleon terminal;'],['binds B₁₂, which is absorbed in the terminal ileum;','binds B₁₂ in the duodenum, and the complex is absorbed in the terminal ileum;']],
-  oe_017:[['pareja conspecific y','pareja conespecífica y']],
-  og_034:[['Las estructuras vestigiales evidencian:','Las estructuras vestigiales son:'],['Homólogas reducidas de ancestros.','Órganos reducidos, heredados de un ancestro.'],['Vestigial structures are evidence of:','Vestigial structures are:'],['Reduced homologous structures from ancestors.','Reduced organs inherited from an ancestor.']]};
-const arregla=q=>ARREGLOS[q.id]?JSON.parse(ARREGLOS[q.id].reduce((s,[a,b])=>s.replace(a,b),JSON.stringify(q))):q;
+  'n1-03-10':[["en la fase luminosa","en la fase fotodependiente"]],
+  'n1-03-11':[["¿Qué aporta la fase luminosa al ciclo","¿Qué aporta la fase fotodependiente al ciclo"]],
+  b3_017:[["ocurre la fase dependiente de la luz?","ocurre la fase fotodependiente?"],["La fase dependiente de la luz (reacciones luminosas) ocurre","La fase fotodependiente ocurre"]],
+  b3_050:[["durante la fase oscura del ciclo de Calvin completo","durante la fase fotoindependiente, en el ciclo de Calvin"],["during the dark stage of the Calvin cycle","during the light-independent stage, in the Calvin cycle"]],
+  b3_062:[["durante la fase oscura fotosintética","durante la fase fotoindependiente de la fotosíntesis"],["during the dark stage of photosynthesis","during the light-independent stage of photosynthesis"]],
+  oa_073:[["se une a la B₁₂ en el íleon terminal;","se une a la B₁₂ en el duodeno, y el complejo se absorbe en el íleon terminal;"],["binds B₁₂, which is absorbed in the terminal ileum;","binds B₁₂ in the duodenum, and the complex is absorbed in the terminal ileum;"]],
+  oe_017:[["pareja conspecific y","pareja conespecífica y"]],
+  og_034:[["Las estructuras vestigiales evidencian:","Las estructuras vestigiales son:"],["Homólogas reducidas de ancestros.","Órganos reducidos, heredados de un ancestro."],["Vestigial structures are evidence of:","Vestigial structures are:"],["Reduced homologous structures from ancestors.","Reduced organs inherited from an ancestor."]],
+  p29:[["(quimiósmosis)","(quimiosmosis)"]],
+  '1-7-05':[[" peptidoglucano "," peptidoglicano "],["peptidoglucano,","peptidoglicano,"]],
+  'n1-01-05':[["peptidoglucano.","peptidoglicano."],["peptidoglucano","peptidoglicano"]],
+  'n1-10-02':[["peptidoglucano","peptidoglicano"]],
+  'n1-10-16':[["peptidoglucano.","peptidoglicano."]],
+  'n1-13-05':[["Unaltered parent rock","Unweathered bedrock"]],
+  op_009:[[" endosperma "," endospermo "],["espermatozoide","núcleo espermático"],["(endosperma","(endospermo"]],
+  op_012:[["endosperma","endospermo"]],
+  op_042:[["endosperma","endospermo"]],
+  oa_070:[["cGMP-dependientes.","GMPc-dependientes."]],
+  og_061:[["conjugación (pili), además","conjugación (pilus), además"],["(pili),","(pilus),"]],
+  ob_019:[["cápside.","cápsida."],["cápside","cápsida"]],
+  'w09-01':[["peptidoglucano","peptidoglicano"]],
+  'w09-02':[["la especie","el epíteto específico"]],
+  'w09-16':[["peptidoglucano","peptidoglicano"]],
+  'w12-16':[["peptidoglucano.","peptidoglicano."]],
+  b2_060:[["citosolicas","citosólicas"]],
+  b2_054:[["reticulan,","reticula,"]],
+  b2_046:[["organelos","orgánulos"]],
+  b2_061:[["organelos","orgánulos"]],
+  b2_017:[["el dominio del","llevan en su interior un túbulo de"],["(desmotúbulo),","(el desmotúbulo),"]],
+  b2_035:[["extracel.","extracelular."]],
+  b2_042:[["nucleolo.","nucléolo."],["2×H₃, 2×H₄).","2×H3, 2×H4)."],["H₁","H1"]],
+  b2_058:[["(organelos","(orgánulos"]],
+  b3_034:[["La FADH₂","El FADH₂"]],
+  b3_019:[["dependiente de la luz","fotodependiente"]],
+  b3_046:[["endoplásmico","endoplasmático"]],
+  b3_032:[["convertirse CO₂.","convertirse en CO₂."]],
+  b3_052:[["por las estomas","por los estomas"]],
+  b3_042:[["intenso.","prolongado."],["intense","prolonged"]],
+  b3_057:[["a un ácido α-cetoácido ","a un α-cetoácido "],[" ácido",""]],
+  b3_021:[["de fijación del carbono)","fotoindependiente)"],["dependiente de la luz.","fotodependiente."]],
+  b4_035:[["(desnaturalización 94°C, hibridación","(desnaturalización ~95 °C, hibridación"],["hibridación ~60°C, extensión","hibridación 50-65 °C, extensión"],["extensión 72°C) amplifica","extensión 72 °C) amplifica"],["94°C,","~95 °C,"],["~60°C,","50-65 °C,"],["72°C)","72 °C)"]],
+  b5_013:[["(glicoproteínas","(glucoproteínas"]],
+  b5_037:[["pili","un pilus"]],
+  b5_034:[["glicoproteínas","glucoproteínas"]],
+  b5_018:[["prión","prion"]],
+  b5_036:[["(SIDA,","(sida,"],["SIDA,","sida,"]],
+  b5_020:[["prión?","prion?"]],
+  b5_017:[["autoreplicativos","autorreplicativos"]],
+  b6_001:[["citoquinas","citocinas"]],
+  b6_027:[["SIDA).","sida)."],["(SIDA,","(sida,"]],
+  b6_026:[["SIDA.","sida."]],
+  b6_028:[["citoquinas","citocinas"]],
+  b6_033:[["nódulos","ganglios"]],
+  b6_020:[["nódulos","ganglios"]],
+  b6_007:[["de moléculas de clase ","de moléculas del MHC de clase "],["MHC tipo uno propio.","I propias."]],
+  b6_055:[["glicoproteínas","glucoproteínas"]],
+  b6_014:[["nódulos","ganglios"]],
+  b6_008:[["epitopos","epítopos"],["MHC tipo uno celular.","del MHC de clase I."]]};
+const arregla=q=>ARREGLOS[q.id]?JSON.parse(ARREGLOS[q.id].reduce((s,[a,b])=>s.replace(a,()=>b),JSON.stringify(q))):q;
 const mete=async k=>{const u='datos/pago.bin?v='+PAGO.v,r=await fetch(u);if(!r.ok)throw Error(r.status);const b=new Uint8Array(await r.arrayBuffer());let d;try{d=JSON.parse(new TextDecoder().decode(await descifra(k,b)))}catch(e){throw Object.assign(Error('llave'),{mal:1})}
-  const m=new Map(d.q.map(q=>[q.id,arregla(q)])),w=new Map(d.x.map(q=>[q.id,q]));Q=Q.map(q=>q.x?m.get(q.id)||q:q);X=X.map(q=>q.x?w.get(q.id)||q:q);llave=k;
+  const m=new Map(d.q.map(q=>[q.id,arregla(q)])),w=new Map(d.x.map(q=>[q.id,arregla(q)]));Q=Q.map(q=>q.x?m.get(q.id)||q:q);X=X.map(q=>q.x?w.get(q.id)||q:q);llave=k;
   try{const c=await caches.open('pago');for(const q of await c.keys())if(!q.url.endsWith(u))await c.delete(q);if(!await c.match(u))await c.put(u,new Response(b))}catch(e){}};
 const canjea=async s=>{const c=s.toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length!=16)throw Object.assign(Error('largo'),{mal:'no'});
   await activa(await registro('abre',c),c)};
@@ -360,7 +410,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&$('#visor').innerHTML){$('#visor').innerHTML='';return}if(!ses?.qs||ses.hecho||e.ctrlKey||e.metaKey||e.altKey)return;const i='1234'.indexOf(e.key)>=0?'1234'.indexOf(e.key):'abcd'.indexOf(e.key.toLowerCase());if(e.key.length==1&&i>=0){const b=document.querySelectorAll('.o')[i];if(b&&!b.disabled)b.click()}});
 addEventListener('hashchange',()=>{if(ses&&!ses.borra)clearInterval(ses.reloj);ses=null;if(!/^(progreso|pasa=)/.test(ruta()))trae=null;$('#visor').innerHTML='';pinta();scrollTo(0,0)});
 // Carga del temario: si una descarga se corta, se reintenta sola antes de avisar
-const dir=f=>'datos/'+f+'.json?v=f57614d9';
+const dir=f=>'datos/'+f+'.json?v=2c1824c9';
 const baja=async f=>{for(let i=0;;i++){const c=window.AbortController&&new AbortController(),k=setTimeout(()=>c&&c.abort(),3e4);try{const u=dir(f),r=await fetch(i?u+(u.includes('?')?'&':'?')+'r='+i:u,{signal:c?c.signal:undefined,...(i?{cache:'reload'}:{})});if(!r.ok)throw Error(r.status);return await r.json()}catch(e){if(i>3)throw Object.assign(Error(f+': '+(e.message||e)),{red:1});await new Promise(s=>setTimeout(s,600*2**i))}finally{clearTimeout(k)}}};
 const lento=setTimeout(()=>{app.insertAdjacentHTML('beforeend',`<p class="m" style="padding-top:18px">${t('Cargando el temario…','Loading the course…')}</p>`)},2500);
 A.reint=async()=>{try{for(const k of await caches.keys())if(k.startsWith('app-'))await caches.delete(k);for(const w of await navigator.serviceWorker.getRegistrations())await w.unregister()}catch(e){}location.reload()};
