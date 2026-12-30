@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-31",
+ "tipo": "noticia",
+ "icono": "🪱",
+ "es": {
+  "cuando": "Diciembre de 2026",
+  "gancho": "¿Tienen todas tus células el mismo ADN? Este gusano tira el 61 % del suyo",
+  "texto": "El gusano microscópico «Auanema rhodense» corta sus cromosomas por 28 puntos cuando es un embrión de unas pocas decenas de células, y elimina alrededor del 61 % del ADN. Casi todo son secuencias repetidas: ahí está solo un 3 % de sus genes. Únicamente dos células guardan el genoma completo, y se cree que son las que darán los óvulos y los espermatozoides. Nadie sabe todavía por qué lo hace.",
+  "clase": "¿Por qué tiene sentido que justo las células que darán los gametos conserven el genoma entero?",
+  "temas": [
+   [
+    "4.º ESO · Genética molecular",
+    "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#3-genetica-molecular"
+   ],
+   [
+    "2.º Bach · El núcleo y el ciclo celular",
+    "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-10"
+   ]
+  ]
+ },
+ "en": {
+  "cuando": "December 2026",
+  "gancho": "Do all your cells have the same DNA? This worm throws away 61% of its own",
+  "texto": "The microscopic worm Auanema rhodense cuts its chromosomes at 28 points when it is an embryo of just a few dozen cells, and discards about 61% of its DNA. Almost all of it is repeated sequences: only about 3% of its genes are there. Just two cells keep the complete genome, and they are thought to be the ones that will give rise to eggs and sperm. Nobody knows yet why it does this.",
+  "clase": "Why does it make sense that the cells that will form the gametes are the ones that keep the whole genome?",
+  "temas": [
+   [
+    "4.º ESO · Molecular Genetics",
+    "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-3"
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "nombre": "PNAS",
+   "url": "https://doi.org/10.1073/pnas.2632821123",
+   "original": true
+  },
+  {
+   "nombre": "University of Warwick, ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+  }
+ ]
+}

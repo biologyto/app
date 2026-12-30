@@ -1,0 +1,44 @@
+{
+ "fecha": "2027-01-02",
+ "tipo": "noticia",
+ "icono": "🪼",
+ "es": {
+  "cuando": "Diciembre de 2026",
+  "gancho": "La medusa que, cuando las cosas van mal, vuelve a su infancia",
+  "texto": "Ante un estrés como un golpe de calor, la medusa adulta «Turritopsis dohrnii» puede volver a ser pólipo, su fase juvenil, en unos dos a siete días. Un estudio ha seguido el cambio célula a célula: algunas células ya especializadas se transforman en tipos que no se habían descrito. También ha visto que tiene más genes de la familia RAS que las otras medusas comparadas. No es inmortal de verdad: pueden comérsela o puede enfermar.",
+  "clase": "¿Qué diferencia hay entre no envejecer y no morir? ¿Qué pasaría en una población que solo se rejuveneciera?",
+  "temas": [
+   [
+    "4.º ESO · Biología celular",
+    "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#1-biologia-celular"
+   ],
+   [
+    "1.º Bach · Especies que estudiamos: animales",
+    "https://biologyto.blogspot.com/p/biologia-1-bachillerato.html#tema-a3"
+   ]
+  ]
+ },
+ "en": {
+  "cuando": "December 2026",
+  "gancho": "The jellyfish that goes back to its childhood when things get tough",
+  "texto": "Under stress such as a heat shock, the adult jellyfish Turritopsis dohrnii can turn back into a polyp, its juvenile stage, in about two to seven days. A study has followed the change cell by cell: some specialised cells turn into types that had not been described before. It also found more genes of the RAS family than in the other jellyfish compared. It is not truly immortal: it can still be eaten or fall ill.",
+  "clase": "What is the difference between not ageing and not dying? What would happen in a population that only rejuvenated?",
+  "temas": [
+   [
+    "4.º ESO · Cell Biology",
+    "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-1"
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "nombre": "Cell",
+   "url": "https://doi.org/10.1016/j.cell.2026.10.048",
+   "original": true
+  },
+  {
+   "nombre": "Cell Press, EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1154428"
+  }
+ ]
+}

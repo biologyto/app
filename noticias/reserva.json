@@ -1,0 +1,466 @@
+[
+ {
+  "tipo": "hito",
+  "icono": "🧂",
+  "es": {
+   "cuando": "1993",
+   "gancho": "La revolución genética que empezó en unas salinas de Alicante",
+   "texto": "En 1993, Francis Mojica, de la Universidad de Alicante, encontró unas secuencias repetidas en el ADN de un microbio de las salinas de Santa Pola. Años después las llamó CRISPR y en 2003 se dio cuenta de que eran la memoria de una defensa contra los virus. De ese sistema nació la herramienta con la que hoy se editan genes en todo el mundo.",
+   "clase": "Mojica no buscaba una herramienta. ¿Debe financiarse la investigación que no tiene una utilidad inmediata?",
+   "temas": [
+    [
+     "2.º Bach · Ingeniería genética",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-15"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1993",
+   "gancho": "The genetic revolution that began in some salt ponds in Alicante",
+   "texto": "In 1993 Francis Mojica, of the University of Alicante, found some repeated sequences in the DNA of a microbe from the Santa Pola salt ponds. Years later he named them CRISPR, and in 2003 he realised that they were the memory of a defence against viruses. That system gave rise to the tool now used to edit genes all over the world.",
+   "clase": "Mojica was not looking for a tool. Should research with no immediate use be funded?",
+   "temas": [
+    [
+     "4.º ESO · Molecular Genetics",
+     "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-3"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Lluís Montoliu, Science Media Centre España",
+    "url": "https://sciencemediacentre.es/node/1686"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🥤",
+  "es": {
+   "cuando": "1984",
+   "gancho": "El médico que se bebió un caldo de bacterias para demostrar que tenía razón",
+   "texto": "En julio de 1984, el australiano Barry Marshall se tragó un cultivo de «Helicobacter pylori». Quería probar que esa bacteria, y no los nervios, estaba detrás de muchas úlceras. A los diez días tenía el estómago infectado, aunque sin úlcera; después se trató con antibióticos. En 2005 compartió el Nobel con Robin Warren.",
+   "clase": "¿Qué demuestra un experimento con una sola persona y qué no? ¿Era ético hacerlo?",
+   "temas": [
+    [
+     "3.º ESO · Salud, enfermedad e inmunidad",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-3-eso-en-espanol.html#11-salud-enfermedad-e-inmunidad"
+    ],
+    [
+     "2.º Bach · Enfermedades infecciosas e inmunización",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-19"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1984",
+   "gancho": "The doctor who drank a broth of bacteria to prove he was right",
+   "texto": "In July 1984 the Australian Barry Marshall swallowed a culture of Helicobacter pylori. He wanted to show that this bacterium, and not stress, was behind many ulcers. Ten days later his stomach was infected, although he had no ulcer; he then took antibiotics. In 2005 he shared the Nobel Prize with Robin Warren.",
+   "clase": "What does an experiment on a single person prove, and what does it not? Was it ethical?",
+   "temas": [
+    [
+     "3.º ESO · Health, Disease and Immunity",
+     "https://biologyto.blogspot.com/p/bio-3eso.html#extra"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Lasker Foundation",
+    "url": "https://laskerfoundation.org/gut-feeling/"
+   },
+   {
+    "nombre": "Premio Nobel 2005",
+    "url": "https://www.nobelprize.org/prizes/medicine/2005/marshall/interview"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🐟",
+  "es": {
+   "cuando": "1938",
+   "gancho": "Se creía extinguido desde los dinosaurios y apareció en una red de pesca",
+   "texto": "El 22 de diciembre de 1938, Marjorie Courtenay-Latimer, conservadora de un pequeño museo de Sudáfrica, vio un pez muy extraño entre la captura de un barco. Era un celacanto, de un grupo que solo se conocía por fósiles y que se daba por desaparecido hacía unos 70 millones de años. Hoy se conocen dos especies vivas.",
+   "clase": "¿Es correcto llamarlo «fósil viviente»? ¿Ha dejado de evolucionar?",
+   "temas": [
+    [
+     "4.º ESO · Origen y evolución de la vida",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#6-origen-y-evolucion-de-la-vida"
+    ],
+    [
+     "1.º Bach · Evolución y clasificación",
+     "https://biologyto.blogspot.com/p/biologia-1-bachillerato.html#tema-6"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1938",
+   "gancho": "It was thought extinct since the dinosaurs, and it turned up in a fishing net",
+   "texto": "On 22 December 1938 Marjorie Courtenay-Latimer, curator of a small museum in South Africa, spotted a very strange fish in a boat’s catch. It was a coelacanth, from a group known only from fossils and thought to have disappeared some 70 million years earlier. Two living species are known today.",
+   "clase": "Is it right to call it a “living fossil”? Has it stopped evolving?",
+   "temas": [
+    [
+     "4.º ESO · Origin and Evolution of Life",
+     "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-6"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Natural History Museum, Londres",
+    "url": "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "♨️",
+  "es": {
+   "cuando": "Años sesenta",
+   "gancho": "Sin una bacteria de aguas termales no habría pruebas PCR",
+   "texto": "En los años sesenta, Thomas Brock estudió las aguas casi hirvientes de Yellowstone por pura curiosidad y encontró allí la bacteria «Thermus aquaticus». Una de sus enzimas, la polimerasa Taq, sigue funcionando a temperaturas que estropean la mayoría de las proteínas. Por eso se usa para copiar ADN una y otra vez en la PCR.",
+   "clase": "¿Qué le pasaría a la ADN polimerasa humana al calentarla a 95 °C en cada ciclo?",
+   "temas": [
+    [
+     "2.º Bach · Ingeniería genética",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-15"
+    ],
+    [
+     "2.º Bach · Enzimas y catabolismo",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-11"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "The 1960s",
+   "gancho": "Without a bacterium from hot springs there would be no PCR tests",
+   "texto": "In the 1960s Thomas Brock studied the near-boiling waters of Yellowstone out of sheer curiosity and found the bacterium Thermus aquaticus there. One of its enzymes, Taq polymerase, keeps working at temperatures that ruin most proteins. That is why it is used to copy DNA over and over again in PCR.",
+   "clase": "What would happen to human DNA polymerase if it were heated to 95 °C in every cycle?",
+   "temas": [
+    [
+     "4.º ESO · Molecular Genetics",
+     "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-3"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "National Park Service, EE. UU.",
+    "url": "https://www.nps.gov/articles/thermophile-yell.htm"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🌋",
+  "es": {
+   "cuando": "1977",
+   "gancho": "Buscaban agua caliente a 2500 metros y encontraron un ecosistema sin sol",
+   "texto": "En febrero de 1977, una expedición de geólogos localizó cerca de las Galápagos las primeras fuentes hidrotermales. Alrededor había almejas, cangrejos y gusanos tubícolas en plena oscuridad. No llevaban ni un biólogo a bordo, porque nadie esperaba encontrar vida. La base de esa red trófica no es la fotosíntesis, sino bacterias que obtienen energía del sulfuro de hidrógeno: la quimiosíntesis.",
+   "clase": "¿Qué dirías ahora de la frase «toda la vida depende de la luz del Sol»?",
+   "temas": [
+    [
+     "2.º Bach · Anabolismo",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-12"
+    ],
+    [
+     "1.º Bach · Dinámica de los ecosistemas",
+     "https://biologyto.blogspot.com/p/biologia-1-bachillerato.html#tema-14"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1977",
+   "gancho": "They were looking for hot water 2,500 metres down and found an ecosystem without sunlight",
+   "texto": "In February 1977 an expedition of geologists located the first hydrothermal vents, near the Galápagos. Around them were clams, crabs and tubeworms, in total darkness. There was no biologist on board, because nobody expected to find life. The base of that food web is not photosynthesis but bacteria that get their energy from hydrogen sulfide: chemosynthesis.",
+   "clase": "What would you now say about the statement “all life depends on sunlight”?",
+   "temas": [
+    [
+     "4.º ESO · Ecology",
+     "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-7"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Woods Hole Oceanographic Institution",
+    "url": "https://www.whoi.edu/feature/history-hydrothermal-vents/discovery/1977.html"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🗺️",
+  "es": {
+   "cuando": "1854",
+   "gancho": "El mapa que señaló a una fuente como culpable de una epidemia",
+   "texto": "En 1854, el cólera mató a unas 500 personas en diez días en el Soho de Londres. Muchos lo achacaban al aire malo. El médico John Snow marcó las muertes en un mapa y vio que se agrupaban alrededor de la fuente de Broad Street. Las autoridades quitaron la palanca de la bomba. Más tarde se supo que una cloaca con fugas contaminaba el agua.",
+   "clase": "¿Qué otras explicaciones habría que descartar antes de culpar a la fuente? ¿Basta con una correlación?",
+   "temas": [
+    [
+     "3.º ESO · Salud, enfermedad e inmunidad",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-3-eso-en-espanol.html#11-salud-enfermedad-e-inmunidad"
+    ],
+    [
+     "4.º ESO · Proyecto científico",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#0-proyecto-cientifico"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1854",
+   "gancho": "The map that pointed to a water pump as the culprit in an epidemic",
+   "texto": "In 1854 cholera killed about 500 people in ten days in Soho, London. Many people blamed bad air. The doctor John Snow marked the deaths on a map and saw that they clustered around the Broad Street pump. The authorities removed the pump handle. It was later found that a leaking sewer had contaminated the water.",
+   "clase": "What other explanations should be ruled out before blaming the pump? Is a correlation enough?",
+   "temas": [
+    [
+     "3.º ESO · Health, Disease and Immunity",
+     "https://biologyto.blogspot.com/p/bio-3eso.html#extra"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "London Museum",
+    "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+   },
+   {
+    "nombre": "Royal College of Surgeons of England",
+    "url": "https://rcseng.ac.uk/library-and-publications/library/blog/mapping-disease-john-snow-and-cholera/"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🌿",
+  "es": {
+   "cuando": "1971",
+   "gancho": "La pista contra la malaria estaba en un libro de hace unos 1600 años",
+   "texto": "El equipo de la científica china Tu Youyou buscaba un remedio contra la malaria en textos antiguos y encontró uno que recomendaba el ajenjo dulce para las fiebres. Al hervir la planta, el extracto se estropeaba. En 1971 probó con éter, que hierve a menor temperatura, y funcionó. De ahí salió la artemisinina, y en 2015, el Nobel.",
+   "clase": "¿Por qué un remedio tradicional tiene que pasar por ensayos antes de llamarse medicamento?",
+   "temas": [
+    [
+     "2.º Bach · Enfermedades infecciosas e inmunización",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-19"
+    ],
+    [
+     "3.º ESO · Salud, enfermedad e inmunidad",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-3-eso-en-espanol.html#11-salud-enfermedad-e-inmunidad"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1971",
+   "gancho": "The clue against malaria was in a book about 1,600 years old",
+   "texto": "The team of the Chinese scientist Tu Youyou was searching ancient texts for a malaria remedy and found one that recommended sweet wormwood for fevers. Boiling the plant spoiled the extract. In 1971 she tried ether, which boils at a lower temperature, and it worked. The result was artemisinin and, in 2015, the Nobel Prize.",
+   "clase": "Why must a traditional remedy go through trials before it can be called a medicine?",
+   "temas": [
+    [
+     "3.º ESO · Health, Disease and Immunity",
+     "https://biologyto.blogspot.com/p/bio-3eso.html#extra"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Premio Nobel, «Women who changed science»",
+    "url": "https://www.nobelprize.org/stories/women-who-changed-science/tu-youyou/"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "💉",
+  "es": {
+   "cuando": "1980",
+   "gancho": "La única enfermedad humana que hemos borrado del planeta",
+   "texto": "La viruela mató a unos 300 millones de personas solo en el siglo XX. Tras una campaña mundial de vacunación, el último contagio natural se dio en Somalia en octubre de 1977: Ali Maow Maalin, que sobrevivió. El 8 de mayo de 1980, la Asamblea Mundial de la Salud declaró erradicada la enfermedad.",
+   "clase": "La viruela no infectaba a otros animales. ¿Por qué eso ayudó tanto a erradicarla?",
+   "temas": [
+    [
+     "2.º Bach · Enfermedades infecciosas e inmunización",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-19"
+    ],
+    [
+     "3.º ESO · Salud, enfermedad e inmunidad",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-3-eso-en-espanol.html#11-salud-enfermedad-e-inmunidad"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1980",
+   "gancho": "The only human disease we have wiped off the planet",
+   "texto": "Smallpox killed some 300 million people in the 20th century alone. After a worldwide vaccination campaign, the last natural infection was in Somalia in October 1977: Ali Maow Maalin, who survived. On 8 May 1980 the World Health Assembly declared the disease eradicated.",
+   "clase": "Smallpox did not infect other animals. Why did that help so much in eradicating it?",
+   "temas": [
+    [
+     "3.º ESO · Health, Disease and Immunity",
+     "https://biologyto.blogspot.com/p/bio-3eso.html#extra"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Organización Mundial de la Salud",
+    "url": "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases"
+   },
+   {
+    "nombre": "National Library of Medicine, EE. UU.",
+    "url": "https://www.nlm.nih.gov/exhibition/smallpox/sp_success.html"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "⛵",
+  "es": {
+   "cuando": "1803",
+   "gancho": "Veintidós niños llevaron la vacuna a América en su propio cuerpo",
+   "texto": "El 30 de noviembre de 1803 zarpó de A Coruña la expedición de Francisco Javier Balmis para llevar la vacuna de la viruela a América y Filipinas. Sin neveras, la única forma de conservarla era pasarla de un niño a otro durante el viaje. Eran 22 niños y los cuidaba Isabel Zendal, rectora de la casa de expósitos.",
+   "clase": "¿Qué problema de conservación tienen hoy algunas vacunas? ¿Aceptaríamos ahora ese método?",
+   "temas": [
+    [
+     "2.º Bach · Enfermedades infecciosas e inmunización",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-19"
+    ],
+    [
+     "3.º ESO · Salud, enfermedad e inmunidad",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-3-eso-en-espanol.html#11-salud-enfermedad-e-inmunidad"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1803",
+   "gancho": "Twenty-two children carried the vaccine to America in their own bodies",
+   "texto": "On 30 November 1803 the expedition of Francisco Javier Balmis set sail from A Coruña to take the smallpox vaccine to America and the Philippines. Without refrigerators, the only way to keep it alive was to pass it from child to child during the voyage. There were 22 children, cared for by Isabel Zendal, the head of the foundling home.",
+   "clase": "What storage problem do some vaccines have today? Would we accept that method now?",
+   "temas": [
+    [
+     "3.º ESO · Health, Disease and Immunity",
+     "https://biologyto.blogspot.com/p/bio-3eso.html#extra"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "CSIC",
+    "url": "https://www.csic.es/sites/default/files/d7/noticias/ndp_balmis_ok.pdf"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🧠",
+  "es": {
+   "cuando": "1906",
+   "gancho": "Compartieron el Nobel y se llevaron la contraria al recogerlo",
+   "texto": "Santiago Ramón y Cajal usó la tinción inventada por Camillo Golgi para mostrar que el sistema nervioso está hecho de células separadas, las neuronas. Golgi defendía que era una red continua. En 1906 les dieron el Nobel a los dos, y en Estocolmo cada uno defendió su idea. Tenía razón Cajal.",
+   "clase": "Los dos usaban la misma técnica. ¿Cómo pudieron llegar a conclusiones opuestas?",
+   "temas": [
+    [
+     "3.º ESO · El sistema nervioso y los sentidos",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-3-eso-en-espanol.html#8a-el-sistema-nervioso-y-los-sentidos"
+    ],
+    [
+     "1.º Bach · Relación en los animales",
+     "https://biologyto.blogspot.com/p/biologia-1-bachillerato.html#tema-12"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1906",
+   "gancho": "They shared the Nobel Prize and contradicted each other when they collected it",
+   "texto": "Santiago Ramón y Cajal used the stain invented by Camillo Golgi to show that the nervous system is made of separate cells, the neurons. Golgi maintained that it was a continuous network. In 1906 both were awarded the Nobel Prize, and in Stockholm each defended his own idea. Cajal was right.",
+   "clase": "Both used the same technique. How could they reach opposite conclusions?",
+   "temas": [
+    [
+     "3.º ESO · The Nervous System and the Senses",
+     "https://biologyto.blogspot.com/p/bio-3eso.html#unit-8a"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Premio Nobel 1906",
+    "url": "https://www.nobelprize.org/prizes/medicine/1906/cajal/article/"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🌽",
+  "es": {
+   "cuando": "1983",
+   "gancho": "Vio genes que saltaban en el maíz y tardaron más de 30 años en darle el Nobel",
+   "texto": "Estudiando los granos de maíz de varios colores, Barbara McClintock descubrió en los años cuarenta y cincuenta que algunos fragmentos de ADN cambian de sitio en los cromosomas y pueden encender o apagar genes. Su trabajo apenas llamó la atención entonces. Recibió el Nobel en 1983.",
+   "clase": "Si las células de la capa de color de un grano tienen todas el mismo origen, ¿por qué puede tener manchas?",
+   "temas": [
+    [
+     "4.º ESO · Mutaciones",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#5-mutaciones"
+    ],
+    [
+     "2.º Bach · La expresión del mensaje genético",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-14"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1983",
+   "gancho": "She saw genes jumping in maize, and the Nobel Prize took more than 30 years to arrive",
+   "texto": "While studying maize kernels of several colours, Barbara McClintock discovered in the 1940s and 1950s that some pieces of DNA move around the chromosomes and can switch genes on or off. Her work attracted little attention at the time. She received the Nobel Prize in 1983.",
+   "clase": "If all the cells in the coloured layer of a kernel share the same origin, why can it have spots?",
+   "temas": [
+    [
+     "4.º ESO · Mutations",
+     "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-5"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Premio Nobel 1983",
+    "url": "https://www.nobelprize.org/prizes/medicine/1983/press-release/"
+   }
+  ]
+ },
+ {
+  "tipo": "hito",
+  "icono": "🍞",
+  "es": {
+   "cuando": "1928",
+   "gancho": "Un moho que se coló en una placa cambió la medicina",
+   "texto": "En 1928, Alexander Fleming observó que un moho del género «Penicillium» había contaminado uno de sus cultivos de estafilococos y que las bacterias cercanas se deshacían. Lo que no logró fue convertirlo en un medicamento: eso lo mostraron Howard Florey y Ernst Chain en 1940. Los tres compartieron el Nobel en 1945.",
+   "clase": "¿Por qué la penicilina daña a las bacterias y no a nuestras células? Pista: la pared celular.",
+   "temas": [
+    [
+     "2.º Bach · Microorganismos y biotecnología",
+     "https://biologyto.blogspot.com/p/biologia-2-bachillerato-espana.html#tema-16"
+    ],
+    [
+     "3.º ESO · Salud, enfermedad e inmunidad",
+     "https://biologyto.blogspot.com/p/biologia-y-geologia-3-eso-en-espanol.html#11-salud-enfermedad-e-inmunidad"
+    ]
+   ]
+  },
+  "en": {
+   "cuando": "1928",
+   "gancho": "A mould that slipped into a dish changed medicine",
+   "texto": "In 1928 Alexander Fleming noticed that a mould of the genus Penicillium had contaminated one of his staphylococcus cultures and that the bacteria nearby were breaking down. What he did not manage was to turn it into a medicine: Howard Florey and Ernst Chain showed that in 1940. The three shared the Nobel Prize in 1945.",
+   "clase": "Why does penicillin harm bacteria and not our cells? Hint: the cell wall.",
+   "temas": [
+    [
+     "3.º ESO · Health, Disease and Immunity",
+     "https://biologyto.blogspot.com/p/bio-3eso.html#extra"
+    ]
+   ]
+  },
+  "fuentes": [
+   {
+    "nombre": "Science History Institute",
+    "url": "https://sciencehistory.org/education/scientific-biographies/alexander-fleming/"
+   }
+  ]
+ }
+]
