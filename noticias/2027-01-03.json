@@ -1,0 +1,48 @@
+{
+ "fecha": "2027-01-03",
+ "tipo": "noticia",
+ "icono": "🌋",
+ "es": {
+  "cuando": "Noviembre de 2026",
+  "gancho": "A más de 6000 metros bajo el mar, un robot encontró las huellas de una erupción explosiva",
+  "texto": "A esa profundidad, la presión del agua frena la expansión de los gases que hace estallar un volcán. Pero en la fosa de las Marianas, a 6148 metros, un robot submarino halló rocas formadas, según sus descubridores, por una avalancha de roca, ceniza y gas ardiente. Serían los restos de erupciones explosivas más profundos que se conocen. Falta encontrar el volcán y datar las rocas, y un vulcanólogo de Oxford duda de que hubiera explosión.",
+  "clase": "Si la presión aumenta 1 atmósfera cada 10 metros, ¿cuánta hay a 6148 metros? ¿Cómo afecta eso al gas del magma?",
+  "temas": [
+   [
+    "4.º ESO · Geología",
+    "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#8-geologia"
+   ],
+   [
+    "1.º Bach · Procesos geológicos internos",
+    "https://biologyto.blogspot.com/p/biologia-1-bachillerato.html#tema-2"
+   ]
+  ]
+ },
+ "en": {
+  "cuando": "November 2026",
+  "gancho": "More than 6,000 metres under the sea, a robot found the traces of an explosive eruption",
+  "texto": "At that depth, water pressure holds back the expanding gases that make a volcano explode. Yet in the Mariana Trench, at 6,148 metres, an underwater robot found rocks formed, according to their discoverers, by an avalanche of rock, ash and scorching gas. They would be the deepest known remains of explosive eruptions. The volcano has yet to be found and the rocks dated, and an Oxford volcanologist doubts that there was an explosion.",
+  "clase": "If pressure rises by 1 atmosphere every 10 metres, what is it at 6,148 metres? How does that affect the gas in magma?",
+  "temas": [
+   [
+    "4.º ESO · Geology",
+    "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-8"
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "nombre": "Frontiers in Earth Science",
+   "url": "https://doi.org/10.3389/feart.2026.1929806",
+   "original": true
+  },
+  {
+   "nombre": "Frontiers, ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+  },
+  {
+   "nombre": "National Geographic",
+   "url": "https://nationalgeographic.com/science/article/challenger-deep-explosive-volcanic-eruption-discovery"
+  }
+ ]
+}
