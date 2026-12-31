@@ -1,0 +1,44 @@
+{
+ "fecha": "2027-01-01",
+ "tipo": "noticia",
+ "icono": "🌴",
+ "es": {
+  "cuando": "Noviembre de 2026",
+  "gancho": "Llevaba más de 130 años en un museo y nadie había visto la flor que escondía",
+  "texto": "Al pasar por rayos X una roca de Kansas recogida en el siglo XIX, apareció el hueco exacto de una flor de unos 100 millones de años, de la época de los dinosaurios y más pequeña que un grano de arroz. Tiene tres sépalos, tres pétalos, seis estambres y tres carpelos: es el registro más antiguo de ese patrón típico de las monocotiledóneas. Sus descubridores creen que se parece sobre todo a una palmera, aunque falta confirmarlo.",
+  "clase": "Cuenta las piezas de una flor de lirio y de una de geranio: ¿cuál es monocotiledónea?",
+  "temas": [
+   [
+    "1.º Bach · Relación y reproducción en las plantas",
+    "https://biologyto.blogspot.com/p/biologia-1-bachillerato.html#tema-10"
+   ],
+   [
+    "4.º ESO · Origen y evolución de la vida",
+    "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#6-origen-y-evolucion-de-la-vida"
+   ]
+  ]
+ },
+ "en": {
+  "cuando": "November 2026",
+  "gancho": "It sat in a museum for over 130 years and nobody had seen the flower hidden inside",
+  "texto": "When a rock collected in Kansas in the 19th century was X-rayed, the exact hollow of a flower appeared: about 100 million years old, from the age of the dinosaurs, and smaller than a grain of rice. It has three sepals, three petals, six stamens and three carpels, the oldest record of that typical monocot pattern. Its discoverers think it looks most like a palm, although this still has to be confirmed.",
+  "clase": "Count the parts of a lily flower and of a geranium flower: which one is the monocot?",
+  "temas": [
+   [
+    "4.º ESO · Origin and Evolution of Life",
+    "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-6"
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "nombre": "American Journal of Botany",
+   "url": "https://doi.org/10.1002/ajb2.70286",
+   "original": true
+  },
+  {
+   "nombre": "Royal Botanic Gardens, Kew",
+   "url": "https://www.kew.org/about-us/press-media/fossil-flower-Tomlinsoniella-pedicellata"
+  }
+ ]
+}
