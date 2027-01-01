@@ -1,0 +1,44 @@
+{
+ "fecha": "2027-01-04",
+ "tipo": "noticia",
+ "icono": "🐜",
+ "es": {
+  "cuando": "Diciembre de 2026",
+  "gancho": "Las «hormigas zombis» siguen aferradas a las plantas muchos meses después de morir",
+  "texto": "El hongo «Ophiocordyceps» hace que la hormiga infectada trepe a una planta y muerda una hoja antes de morir. En la selva de Borneo, un equipo ha comprobado que los cadáveres pueden seguir ahí al menos diez meses, más que los de otros invertebrados infectados. Quizá ayude ese mordisco final. Por eso, ver muchas hormigas muertas no siempre significa que haya muchos contagios nuevos. Aún no se sabe si el hongo sigue soltando esporas todo ese tiempo.",
+  "clase": "Si cuentas 50 hormigas muertas en un solo día, ¿puedes saber cuántas se infectan cada mes? ¿Qué datos te faltan?",
+  "temas": [
+   [
+    "4.º ESO · Ecología",
+    "https://biologyto.blogspot.com/p/biologia-y-geologia-4-eso-en-espanol.html#7-ecologia"
+   ],
+   [
+    "1.º Bach · Dinámica de los ecosistemas",
+    "https://biologyto.blogspot.com/p/biologia-1-bachillerato.html#tema-14"
+   ]
+  ]
+ },
+ "en": {
+  "cuando": "December 2026",
+  "gancho": "“Zombie ants” keep clinging to plants for many months after they die",
+  "texto": "The fungus Ophiocordyceps makes an infected ant climb a plant and bite a leaf before it dies. In the rainforest of Borneo, a team has found that the corpses can stay there for at least ten months, longer than those of other infected invertebrates. That final bite may help. So seeing many dead ants does not always mean that there are many new infections. It is not yet known whether the fungus keeps releasing spores all that time.",
+  "clase": "If you count 50 dead ants on a single day, can you tell how many are infected each month? What data are missing?",
+  "temas": [
+   [
+    "4.º ESO · Ecology",
+    "https://biologyto.blogspot.com/p/calendario-de-biologia.html#unit-7"
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "nombre": "PeerJ",
+   "url": "https://doi.org/10.7717/peerj.22065",
+   "original": true
+  },
+  {
+   "nombre": "Queen Mary University of London",
+   "url": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/the-last-of-us-zombie-ant-fungus-corpses-really-do-last.html"
+  }
+ ]
+}
